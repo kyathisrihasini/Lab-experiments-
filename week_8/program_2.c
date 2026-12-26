@@ -16,3 +16,4 @@ void main()
         l=lcm(a,b,b);
     printf("LCM of %d and %d is %d\n",a,b,l);
 }
+
