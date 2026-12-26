@@ -12,3 +12,4 @@ printf("Do not use the pointer now, it is a dangling pointer\n");
 p = NULL;
 printf("Pointer set to NULL after showing dangling pointer\n");
 }
+
