@@ -31,3 +31,4 @@ void main()
     printf("%s %d %.2f\n",s[i].name,s[i].total,s[i].average);
   }
 }
+
