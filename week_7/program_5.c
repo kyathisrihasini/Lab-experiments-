@@ -29,3 +29,4 @@ mn = min(a, b, c);
 printf("Maximum = %.2f\n", mx);
 printf("Minimum = %.2f\n", mn);
 }
+
