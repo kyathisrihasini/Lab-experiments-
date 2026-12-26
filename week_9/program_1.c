@@ -19,3 +19,4 @@ void main()
     printf("Minimum element is %d\n",min);
     printf("Maximum element is %d\n",max);
 }
+
