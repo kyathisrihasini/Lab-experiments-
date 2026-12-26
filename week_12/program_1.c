@@ -11,3 +11,4 @@ void main()
     }
     printf("Length of string = %d\n", l);
 }
+
