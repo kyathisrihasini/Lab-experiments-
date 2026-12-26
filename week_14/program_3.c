@@ -23,3 +23,4 @@ void main()
   printf("Author: %s\n",b.author);
   printf("Price: %.2f\n",b.price);
 }
+
