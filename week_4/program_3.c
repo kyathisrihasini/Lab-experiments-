@@ -12,3 +12,4 @@ void main()
     printf("\ntotal Marks = %d", total);
     printf("\nAverage Marks = %.2f\n", average);
 }
+
