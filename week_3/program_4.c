@@ -7,3 +7,4 @@ int main()
     distance =speed*time;
     printf("distance = %.2f", distance);
 } 
+
