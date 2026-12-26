@@ -6,3 +6,4 @@ int main()
  scanf("%d",&a);
  printf("%d is a number",a);
 } 
+
