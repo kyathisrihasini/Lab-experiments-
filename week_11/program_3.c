@@ -16,3 +16,4 @@ q++;
 *q = '\0';
 printf("Copied string: %s\n", s2);
 }
+
