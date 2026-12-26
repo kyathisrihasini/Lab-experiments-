@@ -13,3 +13,4 @@ void main()
     s=sum(n);
     printf("Sum of series from 1 to %d is %d\n",n,s);
 }
+
