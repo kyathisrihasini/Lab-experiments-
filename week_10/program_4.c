@@ -5,7 +5,7 @@ int n, i, j, t;
 int a[20];
 printf("Enter number of elements: ");
 scanf("%d", &n);
-printf("Enter %d elements:\n", n);
+printf("Enter %d elements:\n", n); 
 for(i = 0; i < n; i++)
 {
 scanf("%d", &a[i]);
