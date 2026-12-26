@@ -24,3 +24,4 @@ void main()
   printf("Roll: %d\n",s2.roll);
   printf("Marks: %d\n",s2.marks);
 }
+
