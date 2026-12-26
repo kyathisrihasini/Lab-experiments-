@@ -18,3 +18,4 @@ int main(int argc, char *argv[])
     printf("\nTotal = %d\n", t);
     return 0;
 }
+
