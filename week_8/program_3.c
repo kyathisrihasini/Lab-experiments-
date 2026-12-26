@@ -13,3 +13,4 @@ void main()
     f=fact(n);
     printf("Factorial of %d is %d\n",n,f);
 }
+
