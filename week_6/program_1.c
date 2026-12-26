@@ -10,3 +10,4 @@ fact=fact*i;
 }
 printf("the factorial of %d is %d",n,fact);
 }
+
