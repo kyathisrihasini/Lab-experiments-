@@ -7,3 +7,4 @@ int main()
  SI=P*T*R/100;
  printf("SI=%f",SI); 
 } 
+
