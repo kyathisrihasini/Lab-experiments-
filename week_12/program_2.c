@@ -9,3 +9,4 @@ void main()
     printf("Original string = %s\n", s1);
     printf("Copied string = %s\n", s2);
 }
+
