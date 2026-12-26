@@ -39,3 +39,4 @@ int main(int argc,char *argv[])
   printf("Files merged successfully.\n");
   return 0;
 }
+
