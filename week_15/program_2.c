@@ -13,3 +13,4 @@ void main()
   fclose(fp);
   printf("Text read from binary file: %s\n",rstr);
 }
+
