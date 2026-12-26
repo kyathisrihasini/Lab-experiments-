@@ -4,7 +4,7 @@ void main()
 char s[100];
 char *p;
 int l = 0, u = 0, d = 0, o = 0;
-printf("Enter a string: ");
+printf("Enter a string: "); 
 scanf("%s", s);
 p = s;
 while(*p != '\0')
