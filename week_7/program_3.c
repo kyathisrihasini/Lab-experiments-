@@ -14,3 +14,4 @@ p = PERI_RECT(l, b);
 printf("Area of circle = %.2f\n", a);
 printf("Perimeter of rectangle = %.2f\n", p);
 }
+
