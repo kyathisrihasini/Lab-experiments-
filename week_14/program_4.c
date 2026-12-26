@@ -19,3 +19,4 @@ void main()
   printf("After storing float: i=%d c=%c f=%.2f\n",d.i,d.c,d.f);
   printf("All members of a union share the same memory, so only the last value written stays correct.\n");
 }
+
