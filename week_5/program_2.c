@@ -23,3 +23,4 @@ void main() {
     printf("\nTotal Bill Amount = %.2f", total_bill);
     }
 }
+
