@@ -17,3 +17,4 @@ void main()
         printf("%d ",fib(i));
     printf("\n");
 }
+
