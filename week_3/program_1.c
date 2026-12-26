@@ -8,3 +8,4 @@ int main()
     result = sqrt(n);
     printf("Square root = %.2f", result);
 }
+
