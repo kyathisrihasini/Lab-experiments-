@@ -11,3 +11,4 @@ int main()
  C= (F - 32) * 5 / 9;
  printf("Celsius = %f",C);
 }
+
