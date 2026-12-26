@@ -35,3 +35,4 @@ void main()
     printf("1's complement is %s\n",one);
     printf("2's complement is %s\n",two);
 }
+
