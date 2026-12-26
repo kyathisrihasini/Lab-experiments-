@@ -18,3 +18,4 @@ void main()
     printf("Sum = %d\n", s);
     free(a);
 }
+
