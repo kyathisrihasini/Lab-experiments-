@@ -2,7 +2,7 @@
 void main()
 {
 int r, c, i, j;
-int a[10][10], t[10][10];
+int a[10][10], t[10][10]; 
 printf("Enter rows and columns: ");
 scanf("%d %d", &r, &c);
 printf("Enter matrix:\n");
