@@ -22,3 +22,4 @@ void main()
         printf("First string is smaller\n");
     }
 }
+
