@@ -6,6 +6,7 @@ printf("enter any number");
 scanf("%d",&n);
 original=n;
 while(n>0)
+{
 remainder=n%10;
 reversed=reversed*10+remainder;
 n=n/10;

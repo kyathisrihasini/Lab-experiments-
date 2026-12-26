@@ -9,10 +9,10 @@ int main()
     {
         s = (a + b + c) / 2;
         area = sqrt(s * (s - a) * (s - b) * (s - c));
-        printf("/nArea = %.2f", area);
+        printf("\nArea = %.2f", area);
     }
     else
     {
-        printf("/nInvalid triangle");
+        printf("\nInvalid triangle");
     }
 }

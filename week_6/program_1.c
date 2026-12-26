@@ -8,5 +8,5 @@ for(i=1;i<=n;i++)
 {
 fact=fact*i;
 }
-printf(the factorial of %d id %d",n,fact);
+printf("the factorial of %d is %d",n,fact);
 }

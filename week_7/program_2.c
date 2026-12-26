@@ -3,9 +3,17 @@ long long factorial(int n);
 int main(){
 int n;
 long long result;
-printf("entera number");
+printf("enter a number");
   scanf("%d",&n);
   result=factorial(n);
-  printf("factorial of %d=%lld\n",n,resul);
+  printf("factorial of %d=%lld\n",n,result);
   return 0;
+}
+long long factorial(int n){
+long long f=1;
+int i;
+for(i=1;i<=n;i++){
+f=f*i;
+}
+return f;
 }

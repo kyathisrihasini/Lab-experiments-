@@ -2,9 +2,9 @@
 #include <math.h>
 int main()
 {
-    float n,square root; 
+    float n,result; 
     printf("Enter a number");
     scanf("%f", &n);
     result = sqrt(n);
-    printf("Square root = %.2f", square root);
+    printf("Square root = %.2f", result);
 }

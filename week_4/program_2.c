@@ -8,7 +8,7 @@ if(a>b && a>c){
 printf("a is maximum");
 }
 else if(b>c){
-printf("b is maximumm");
+printf("b is maximum");
 }
 else{
 printf("c is maximum");

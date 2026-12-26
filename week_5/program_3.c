@@ -7,7 +7,7 @@ void main() {
     scanf("%f %f %f",&a,&b,&c);
 
     if(a==0){
-      printf("\nnot quadratic")'
+      printf("\nnot quadratic");
         }
   else{
     d = b*b - 4*a*c;
@@ -26,7 +26,9 @@ void main() {
     else {
         realPart = -b / (2 * a);
         imagPart = sqrt(-d) / (2 * a);
-        printf("Roots are complex and different.\n");
+        printf("\nRoots are complex and different.");
+        printf("\nRoot 1 = %.2f + %.2fi", realPart, imagPart);
+        printf("\nRoot 2 = %.2f - %.2fi", realPart, imagPart);
     }
 }
 }
