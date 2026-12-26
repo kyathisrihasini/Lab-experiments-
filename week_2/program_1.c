@@ -10,3 +10,4 @@ printf("\n %d",sum);
 avg=sum/3.0;
 printf("\n %f",avg); 
 }
+
