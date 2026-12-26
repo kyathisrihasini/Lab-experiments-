@@ -1,6 +1,6 @@
 #include<stdio.h>
 void main()
-{
+{ 
 int r1, c1, r2, c2, i, j, k;
 int a[10][10], b[10][10], p[10][10];
 printf("Enter rows and columns of first matrix: ");
