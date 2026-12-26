@@ -23,3 +23,4 @@ void main()
     else
         printf("Element %d found at position %d\n",key,pos);
 }
+
