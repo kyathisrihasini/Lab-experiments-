@@ -8,3 +8,4 @@ int main()
     CI = P * pow(1+ R/100,T)-P;
     printf("Compound Interest = %.2f", CI);
 }
+
