@@ -18,3 +18,4 @@ void main()
     s3[i + j] = '\0';
     printf("Concatenated string = %s\n", s3);
 }
+
