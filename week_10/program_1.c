@@ -38,3 +38,4 @@ printf("%d ", s[i][j]);
 printf("\n");
 }
 }
+
