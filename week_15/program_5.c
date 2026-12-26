@@ -34,3 +34,4 @@ void main()
   printf("Words: %d\n",words);
   printf("Characters: %d\n",chars);
 }
+
