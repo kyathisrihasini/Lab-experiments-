@@ -10,3 +10,4 @@ void main()
     strcat(s1, s2);
     printf("Concatenated string = %s\n", s1);
 }
+
