@@ -12,3 +12,4 @@ scanf("%d %d %d %d %d %d %d %d %d",&A,&B,&C,&D,&E,&F,&G,&i,&J);
     J=i+i;
     printf("\nJ=%d",J);
 }
+
