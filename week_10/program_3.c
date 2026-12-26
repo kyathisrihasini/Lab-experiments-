@@ -30,3 +30,4 @@ printf("%d ", t[i][j]);
 printf("\n");
 }
 }
+
